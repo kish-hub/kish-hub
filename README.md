@@ -8,7 +8,6 @@ I build software applications, automation tools and digital products that solve 
 
 My background combines mathematics and physics education, professional research, AI model evaluation and international freelance consulting. These experiences influence the problems I choose to solve and the applications I develop.
 
-I use AI-assisted development tools alongside programming, testing and iterative product development to turn ideas into working applications.
 
 ## What I Build
 
