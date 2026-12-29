@@ -1,68 +1,66 @@
 <p align="center">
-  <img src="assets/kelvin-github-banner.svg" alt="Kelvin Kilonzo — software, data, AI evaluation and automation" width="100%" />
+  <img width="100%" src="assets/kelvin-github-banner.svg" alt="Kelvin Kilonzo in Nairobi, Kenya | AI evaluation, Python and automation">
 </p>
 
 <p align="center">
-  <strong>Software Development · Python · AI Evaluation · Automation</strong><br/>
-  Nairobi, Kenya
+  <a href="https://www.linkedin.com/in/kelvin-kilonzo-m/"><img height="29" src="assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/kelvinkilonao"><img height="29" src="assets/kaggle.svg" alt="Kaggle"></a>
+  <a href="https://x.com/KelvinKilonzoo"><img height="29" src="assets/x.svg" alt="X"></a>
+  <a href="https://www.upwork.com/freelancers/kelvinkilonzo"><img height="29" src="assets/upwork.svg" alt="Upwork"></a>
 </p>
+
+I’m an **AI trainer and LLM evaluator** with a background in mathematics and physics education. I build Python tools for everyday tasks, from checking prices in Kenyan shillings to formatting Word documents.
+
+## <img src="assets/code.svg" width="28" align="absmiddle" alt=""> Python projects
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kelvin-kilonzo-m/">LinkedIn</a> ·
-  <a href="https://www.kaggle.com/kelvinkilonao">Kaggle</a> ·
-  <a href="https://x.com/KelvinKilonzoo">X</a> ·
-  <a href="https://www.upwork.com/freelancers/kelvinkilonzo">Upwork</a>
+  <a href="https://github.com/kish-hub/python-learning-lab"><img src="assets/python-learning-lab.svg" width="394" alt="Python Learning Lab | Explore the dataset clearance exercise"></a>
+  <a href="https://github.com/kish-hub/b2b-operations-lab"><img src="assets/b2b-operations-lab.svg" width="394" alt="B2B Operations Lab | Explore the product pricing calculator"></a>
 </p>
 
-## About
+**Would you accept these answers?** Expand each example to compare the claim with the Python output.
 
-I build practical software applications, automation tools and digital products. My interests span **Python development, full-stack applications, AI model evaluation, data analytics and reliable software systems**.
+<details>
+<summary>“The source is approved, so the dataset is ready for training.”</summary>
 
-My background in mathematics and physics education, research, AI evaluation and international consulting helps me approach technical problems through careful analysis, implementation and testing. I am actively growing my programming and software engineering skills through real projects.
+**One input is missing.** In this exercise, an approved source with identifiable data returns `Dataset blocked`. Change only the data state to anonymized and the result becomes `Ready for training`.
 
-## Featured public projects
+[Inspect the four outcomes in Python](https://github.com/kish-hub/python-learning-lab/blob/main/week-01-conditionals/dataset_clearance.py)
 
-| Project | What it demonstrates | Development status |
-| --- | --- | --- |
-| **[B2B Operations Lab](https://github.com/kish-hub/b2b-operations-lab)** | A Python pricing exercise comparing purchase and selling prices in Kenyan shillings. Built as the foundation for future inventory and business analytics tools. [View code](https://github.com/kish-hub/b2b-operations-lab/blob/main/pricing_calculator.py). | Early development |
-| **[Python Learning Lab](https://github.com/kish-hub/python-learning-lab)** | Python fundamentals, functions, conditionals, loops, input validation and test examples, including a dataset-clearance exercise. | Ongoing learning |
+</details>
 
-### Other software work
+<details>
+<summary>“Buying at KES 1,000 and selling at KES 1,250 means KES 250 in net profit.”</summary>
 
-These projects are maintained in **private repositories** while development and verification continue.
+**The subtraction is right. The label is wrong.** The difference is KES 250 per item before other expenses. The calculator compares purchase and selling prices. It has no input for delivery costs or fees.
 
-**Microsoft Word Document Automation** · Python · Windows desktop software  
-A document-processing application for formatting and validating Microsoft Word files, with attention to preserving source content, managing cover pages, handling metadata and testing output. Newer development versions remain subject to verification.
+[Inspect the three pricing cases in Python](https://github.com/kish-hub/b2b-operations-lab/blob/main/pricing_calculator.py)
 
-**Interactive Assessment Web Platform** · Next.js · React · TypeScript  
-A web application in development with responsive interfaces, reusable components and interactive assessment flows. The work includes product research, frontend development and usability evaluation.
+</details>
 
-## Technologies
+[**Run in Colab ↗**](https://colab.research.google.com/github/kish-hub/kish-hub/blob/main/lab.ipynb) · [View the notebook](https://github.com/kish-hub/kish-hub/blob/main/lab.ipynb)
 
-| Used in current projects | Developing further |
-| --- | --- |
-| Python, TypeScript, JavaScript | SQL, data analytics, applied machine learning |
-| Next.js, React, HTML, CSS | API integration and full-stack architecture |
-| Git, GitHub, VS Code, automated testing | Data visualization and advanced Python |
-| Microsoft Word automation and document processing | Production deployment and observability |
+The notebook checks seven cases. In a separate [number guessing game](https://github.com/kish-hub/python-learning-lab/tree/main/week-02-loops), a typo won’t cost you a guess.
 
-## How I Build
+<p align="center">
+  <a href="https://github.com/kish-hub/python-learning-lab/blob/main/week-01-conditionals/dataset_clearance.py"><img src="assets/checks-data.svg" width="32%" alt="Four dataset cases | View Python code"></a>
+  <a href="https://github.com/kish-hub/b2b-operations-lab/blob/main/pricing_calculator.py"><img src="assets/checks-prices.svg" width="32%" alt="Three pricing cases | View Python code"></a>
+  <a href="https://github.com/kish-hub/python-learning-lab/blob/main/week-02-loops/test_guessing_game.py"><img src="assets/checks-game.svg" width="32%" alt="Five guessing game tests | View the test suite"></a>
+</p>
 
-**Understand the problem → plan a focused solution → implement → test → document → improve.**
+## <img src="assets/build.svg" width="28" align="absmiddle" alt=""> Software in development
 
-I value clear requirements, maintainable code, realistic testing, good documentation and incremental progress. I keep learning exercises distinct from production-oriented software and document project maturity without overstating completion.
+**Word automation** · `Python` `Windows`  
+My desktop app formats a copy of a Word document. I test whether headings, page numbers and hyperlinks survive the changes while the original file stays untouched.
 
-## Currently Focusing On
+**Assessment app** · `Next.js` `React` `TypeScript`  
+I’m building reusable question screens and a results preview for an assessment platform. I check how the layout and interactions work on phones and desktops.
 
-- Strengthening Python fundamentals and software design
-- Developing and validating desktop and web applications
-- Expanding toward SQL, data analytics and automation
-- Applying AI model evaluation experience to practical software problems
+<sub>Both projects are in private repositories.</sub>
 
-## Connect
+## <img src="assets/stack.svg" width="28" align="absmiddle" alt=""> Languages and tools
 
-I'm interested in software development, AI evaluation, automation, educational technology, applied analytics and thoughtful technical collaboration.
-
-**[LinkedIn](https://www.linkedin.com/in/kelvin-kilonzo-m/)** · **[GitHub repositories](https://github.com/kish-hub?tab=repositories)**
-
-<sub>Building useful technology through research, experimentation and continuous improvement.</sub>
+<p align="center">
+  <img src="assets/languages.svg" width="394" alt="Python, TypeScript, JavaScript, HTML and CSS">
+  <img src="assets/tools.svg" width="394" alt="React, Next.js, Git, GitHub and VS Code">
+</p>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254" height="94" viewBox="0 0 254 94" role="img" aria-label="3 price cases">
+<title>3 price cases</title>
+<style>@media(prefers-reduced-motion:no-preference){.bar{animation:load .65s ease-out backwards}}@keyframes load{from{opacity:.1}to{opacity:1}}</style>
+<rect x="1" y="1" width="252" height="92" rx="15" fill="#0c132b" stroke="#344264" stroke-width="1.5"/>
+<g font-family="Inter,Arial,Helvetica,sans-serif" font-weight="700">
+<text x="23" y="65" font-size="52" fill="#ffbf68">3</text>
+<text x="80" y="46" font-size="21.5" letter-spacing="-.6" fill="#f5f9ff">Price cases</text>
+</g>
+<rect x="81" y="61" width="37.666666666666664" height="6" rx="1.5" fill="#ffbf68" class="bar" style="animation-delay:0s"/><rect x="123.66666666666666" y="61" width="37.666666666666664" height="6" rx="1.5" fill="#ffbf68" class="bar" style="animation-delay:0.11s"/><rect x="166.33333333333331" y="61" width="37.666666666666664" height="6" rx="1.5" fill="#ffbf68" class="bar" style="animation-delay:0.22s"/>
+<path d="M219 32l12-12m-12 0h12v12" stroke="#95a3c4" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
