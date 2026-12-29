@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kelvin-kilonzo-m/"><img height="29" src="assets/linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://www.kaggle.com/kelvinkilonao"><img height="29" src="assets/kaggle.svg" alt="Kaggle"></a>
-  <a href="https://x.com/KelvinKilonzoo"><img height="29" src="assets/x.svg" alt="X"></a>
-  <a href="https://www.upwork.com/freelancers/kelvinkilonzo"><img height="29" src="assets/upwork.svg" alt="Upwork"></a>
+  <a href="https://www.linkedin.com/in/kelvin-kilonzo-m/"><picture><source media="(max-width: 468px)" srcset="assets/linkedin-icon.svg"><img height="34" src="assets/linkedin.svg" alt="LinkedIn"></picture></a>
+  <a href="https://www.kaggle.com/kelvinkilonao"><picture><source media="(max-width: 468px)" srcset="assets/kaggle-icon.svg"><img height="34" src="assets/kaggle.svg" alt="Kaggle"></picture></a>
+  <a href="https://x.com/KelvinKilonzoo"><img height="34" src="assets/x.svg" alt="X"></a>
+  <a href="https://www.upwork.com/freelancers/kelvinkilonzo"><picture><source media="(max-width: 468px)" srcset="assets/upwork-icon.svg"><img height="34" src="assets/upwork.svg" alt="Upwork"></picture></a>
 </p>
 
 I’m an **AI trainer and LLM evaluator** with a background in mathematics and physics education. I build Python tools for everyday tasks, from checking prices in Kenyan shillings to formatting Word documents.
